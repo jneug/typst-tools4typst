@@ -188,7 +188,7 @@
     } else {
       ""
     }
-  } else if type(element) in ("array", "dictionary") {
+  } else if type(element) in (array, dictionary) {
     return ""
   } else {
     str(element)
