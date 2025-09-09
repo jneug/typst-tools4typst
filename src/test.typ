@@ -197,10 +197,10 @@
 /// #utest(
 ///   `test.is-type(str, "test")`,
 ///   `test.is-type(bool, false)`,
-///   `test.is-type("length", 1em)`,
+///   `test.is-type(length, 1em)`,
 ///   `not test.is-type(int, "test")`,
-///   `not test.is-type("dictionary", false)`,
-///   `not test.is-type("alignment", 1em)`,
+///   `not test.is-type(dictionary, false)`,
+///   `not test.is-type(alignment, 1em)`,
 /// )
 ///
 /// - t (str): name of the type
