@@ -163,6 +163,7 @@
 /// // Tests
 /// #utest(
 ///   `get.text([Hello World!]) == "Hello World!"`,
+///   `get.text(['fweg"o]) == "'fweg\"o"`,
 ///   `get.text(list([Hello], [World!]), sep:"-") == "Hello-World!"`,
 ///   `get.text(5) == "5"`,
 ///   `get.text(5.3) == "5.3"`,
@@ -185,6 +186,8 @@
       text(element.body)
     } else if repr(element.func()) == "space" {
       " "
+    } else if element.func() == smartquote {
+      if element.double { "\"" } else { "'" }
     } else {
       ""
     }
